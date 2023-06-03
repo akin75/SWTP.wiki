@@ -13,4 +13,9 @@ Der 2D Top-Down Shooter ist ein aufregendes Projekt, das im Rahmen des Studiums 
 Unser 2D Top-Down Shooter bietet eine Vielzahl von Funktionen, die das Spielerlebnis spannend und unterhaltsam machen. Zu den Hauptmerkmalen des Spiels gehören:
 
 - **Intuitive Steuerung:** Eine benutzerfreundliche Steuerung ermöglicht es den Spielern, nahtlos durch die Level zu navigieren, zu zielen und ihre Waffen abzufeuern.
-- **Vielfältige Waffen und Power-Ups:** Das Spiel bietet eine Auswahl an tödlichen Waffen und aufregenden Power-Ups, die den Spielern helfen, ihre Gegner effektiv zu bekämpfen und ihre Überlebenschancen zu verbessern. 
+
+- **Vielfältige Waffen und Power-Ups:** Das Spiel bietet eine Auswahl an tödlichen Waffen und aufregenden Power-Ups, die den Spielern helfen, ihre Gegner effektiv zu bekämpfen und ihre Überlebenschancen zu verbessern.
+
+- **Herausforderne Gegner:** Die Spieler müssen ihr Geschick und ihre Reaktionsfähigkeit unter Beweis stellen, indem sie sich einer Vielzahl von herausfordernden Gegnern stellen, von einfachen Schergen bis hin zu mächtigen Bossen.
+
+- **Level-Design:** Das Spiel beinhaltet sorgfältig gestaltete Level mit verschiedenen Umgebungen und taktischen Herausforderungen. Jedes Level bietet einzigartige Schwierigkeiten und Belohnungen, die es zu entdecken gilt. 
