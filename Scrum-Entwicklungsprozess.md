@@ -1,6 +1,6 @@
 # 1. Sprint
 
-## Wir hatten folgende Tickets:
+## Tickets:
 * Als Entwickler brauchen wir eine Testmap, um die Steuerung zu testen
 * Als Spieler will man zielen und schießen, um Gegner zu beseitigen zu können
 * Als Spieler will man sich bewegen , um sich in der Welt fortbewegen zu können
