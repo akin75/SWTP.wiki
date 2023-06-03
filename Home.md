@@ -19,3 +19,6 @@ Unser 2D Top-Down Shooter bietet eine Vielzahl von Funktionen, die das Spielerle
 - **Herausforderne Gegner:** Die Spieler müssen ihr Geschick und ihre Reaktionsfähigkeit unter Beweis stellen, indem sie sich einer Vielzahl von herausfordernden Gegnern stellen, von einfachen Schergen bis hin zu mächtigen Bossen.
 
 - **Level-Design:** Das Spiel beinhaltet sorgfältig gestaltete Level mit verschiedenen Umgebungen und taktischen Herausforderungen. Jedes Level bietet einzigartige Schwierigkeiten und Belohnungen, die es zu entdecken gilt. 
+
+# Ziel dieser Dokumentation
+Diese Dokumentation wurde entwickelt, um Spielern und Entwicklern gleichermaßen eine umfassende Anleitung für den 2D Top-Down Shooter zur Verfügung zu stellen. Hier findest du detaillierte Anweisungen zur Installation des Spiels, zur Konfiguration von Einstellungen, zur Steuerung des Helden, zur Interaktion mit der Spielwelt und vielem mehr. Außerdem bieten wir einen Einblick in den Entwicklungsprozess, die verwendeten Technologien und geben Tipps zur Erweiterung oder Anpassung des Spiels.
