@@ -46,10 +46,21 @@ Das Wave Collapse Algorithmus sorgt dafür, dass wir durch "Zufall" Maps generie
 # 4. Sprint
 
 ## Tickets 
+* Als Spieler möchte ich ein Punktesystem haben, um ein Gamescore zu haben. (von 3. Sprint -> 4. Sprint)
+* Als Spieler möchte ich eine Random generierte Map (Wave Collapse) für mehr Variation. (von 3. Sprint -> 4. Sprint)
+* Als Spieler möchte ich eine GameOver Szene haben, um ein Game Loop abschließen zu können. (von 3. Sprint -> 4. Sprint)
+* Als Spieler möchte ich pausieren können, um den Spielfluss zu unterbrechen. (von 3. Sprint -> 4. Sprint)
+* Als Spieler möchte ich Gegnervariationen für mehr Abwechslung haben. (von 3. Sprint -> 4. Sprint)
+* Als Spieler möchte ich eine GUI haben, um Informationen angezeigt zu bekommen. (von 3. Sprint -> 4. Sprint)
+* Als Spieler möchte ich ein Upgrade System haben, um ein Progress zu haben. (von 3. Sprint -> 4. Sprint)
+* Als Entwickler möchte ich CI/CD haben, um die Arbeit zu erleichtern. (von 3. Sprint -> 4. Sprint)
+* Als Spieler möchte ich ein Mündungsfeuer, für optische Reize haben.
+* Als Spieler möchte ich ein Rückstoß und ein Kamerashake beim Feuern haben, für mehr juicyness.
+* Als Spieler möchte ich ein Wellensystem haben, um ein Game Loop zu haben
 
+In diesem Sprint konnten wir unseren Aufgaben nachgehen und das meiste erledigen. Viele Tickets wurden aus dem vorherigen Sprint übernommen.
 
-
-
+Wir haben nun einen Killcounter als Gamescore und eine CI/CD die unser Spiel als eine ausführbare Datei baut. Allerdings muss die CI/CD noch angepasst werden, dass sie noch Unit-Tests machen kann. Wir sind aber am überlegen diesen Schritt wegzulassen, weil wir die Unit-Tests auch im Unity Editor durchführen können. Unsere Gegnervariationen sind in dem Sprint auch fertig geworden und man konnte sie in ein Wavespawner packen, wo man selbst die Welle bestimmen konnte(Anzahl Gegner und Wellen). Wir haben nun auch eine auch eine GUI oder UI, die uns anzeigt, wie viele Kills, Coins und Wellen wir haben. Es wurde auch ein Upgrade System hinzugefügt, dass uns erlaubt Verbesserungen für unseren spielbaren Charakter Fähigkeiten zu verbessern. Es gibt zurzeit nur eine Auswahl zwischen Leben und Schnelligkeit. In Zukunft kommen auf jeden Fall noch mehr Upgrades hinzu wie z.B. Rüstung oder schnellere Feurrate.    
 
 
 
