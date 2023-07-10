@@ -25,7 +25,7 @@ In diesem Sprint haben wir nochmal als Gruppe besprochen, ob wir einen Top-Down-
 
 Jeder konnte in diesem Sprint seine Tickets bearbeiten und diese erfolgreich abschließen.
 
-# Sprint 3
+# 3. Sprint
 
 ## Tickets
 * Als Spieler möchte ich eine Random generierte Map (Wave Collapse) für mehr Variation
@@ -43,7 +43,7 @@ Tatsächlich haben wir nur 2-3 Tickets in diesem Sprint umsetzen können.
 
 Das Wave Collapse Algorithmus sorgt dafür, dass wir durch "Zufall" Maps generiert bekommen, um im Überlebensmodus gegen unendlich viele und starke Wellen kämpfen können, und somit nicht die Mühe machen müssen, selbst Maps zu gestalten. Wir haben ebenfalls eine  Gameover Szene implementiert, dass wenn unser Character auf 0 Lebenspunkte fällt, das Spiel dann beendet wird. Wenn man kurz stoppen möchte, kann man auch das Spielfluss pausieren, welches durch die "esc" Taste geschieht. Die CI/CD konnte leider nicht fertiggestellt werden, da sie doch etwas komplexer war als gedacht. Durch die Game CI gelingt es uns aber, unseren Spiel zu bauen, testen und cachen. Wir haben auch mehrere Gegnervariationen anstatt nur einen Standard Zombie. Diese sind ein "Runner" (rennt schneller), "Tank" (mehr Lebenspunkte), "Spitter" (Fernkampf Zombie), "Crawler" (halbierte Zombies) und "Mini Zombies" (kleine Zombies).
 
-# Sprint 4
+# 4. Sprint
 
 ## Tickets 
 
