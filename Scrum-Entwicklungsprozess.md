@@ -78,6 +78,13 @@ Nun wo das Spiel mit den ganzen Funktionalitäten und Gegner Variationen haben, 
 Wir haben unseren Wavespawner so angepasst, dass wir selber die Wellen bestimmen können. Es ist möglich selbst die Anzahl und Variationen an Gegnern
 zu bestimmen und diese nach Bedarf im Unity Editor angepasst werden.
 
+# 6. Sprint
+
+# Tickets
+
+7. Sprint
+
+# Tickets
 
 
 
