@@ -62,6 +62,21 @@ In diesem Sprint konnten wir unseren Aufgaben nachgehen und das meiste erledigen
 
 Wir haben nun einen Killcounter als Gamescore und eine CI/CD die unser Spiel als eine ausführbare Datei baut. Allerdings muss die CI/CD noch angepasst werden, dass sie noch Unit-Tests machen kann. Wir sind aber am überlegen diesen Schritt wegzulassen, weil wir die Unit-Tests auch im Unity Editor durchführen können. Unsere Gegnervariationen sind in dem Sprint auch fertig geworden und man konnte sie in ein Wavespawner packen, wo man selbst die Welle bestimmen konnte(Anzahl Gegner und Wellen). Wir haben nun auch eine auch eine GUI oder UI, die uns anzeigt, wie viele Kills, Coins und Wellen wir haben. Es wurde auch ein Upgrade System hinzugefügt, dass uns erlaubt Verbesserungen für unseren spielbaren Charakter Fähigkeiten zu verbessern. Es gibt zurzeit nur eine Auswahl zwischen Leben und Schnelligkeit. In Zukunft kommen auf jeden Fall noch mehr Upgrades hinzu wie z.B. Rüstung oder schnellere Feurrate.    
 
+# 5. Sprint
+
+# Tickets
+* Als Spieler möchte ich verschiedene Gegner in einer Welle haben für mehr Spielspaß.
+* Als Spieler haben wir ein Nachladesystem, damit wir nicht OP sind.
+* Als Spieler möchte ich zerstörbare Kisten mit Items drinnen haben, für mehr Spielabwechslung.
+* Als Entwickler wissen wir, welche Upgrades wir haben können.
+* Als Spieler möchte ich eine Mine setzen können, für mehr Variation zum Schaden machen.
+* Als Entwickler wollen wir die CI erweitern mit Unit Tests, damit wir es selber nicht übernehmen müssen.
+* Als Entwickler möchte ich die Bugs fixen, weil wir ein flüssiges Spiel haben wollen.
+
+Nun wo das Spiel mit den ganzen Funktionalitäten und Gegner Variationen haben, machten wir uns an die Abwechslung im Spielspaß.
+
+Wir haben unseren Wavespawner so angepasst, dass wir selber die Wellen bestimmen können. Es ist möglich selbst die Anzahl und Variationen an Gegnern
+zu bestimmen und diese nach Bedarf im Unity Editor angepasst werden.
 
 
 
