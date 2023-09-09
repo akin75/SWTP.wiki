@@ -28,12 +28,17 @@ Von 3 Zombie Varianten gibt es auch eine Boss Variante.
 
 ## Hier die Auflistung der Zombies (von Links nach Rechts):
 * **Normaler Zombie**
-* **Exploder :**
-* **Runner :**
-* **Spitter :**
-* **Mini Zombie :**
-* **Crawler :** 
-* **Tank :**
+* **Exploder :** Ein explodierender Zombie, wenn er in die Nähe des Spielers gelangt, explodiert er und verursacht viel Schaden
+* **Runner :** Ein schneller Zombie, schneller als alle anderen
+* **Spitter :** Ein Fernkampf Zombie, "spuckt" auf den Spieler Projektile die Schaden verursachen
+* **Mini Zombie :** Ein Zombie, welches durch das Sterben eines Zombies entsteht, es kommen mehrere statt nur einer
+* **Crawler :** Ein krabbelnder Zombie
+* **Tank :** Ein Zombie das viel Schaden aushält
+
+## Die Boss Varianten (von Links nach Rechts):
+* **Boss Exploder**
+* **Boss Spitter**
+* **Boss Tank**
 
 
 
