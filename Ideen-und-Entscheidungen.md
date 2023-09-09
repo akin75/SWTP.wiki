@@ -12,3 +12,7 @@ Einen roten Faden hatten wir nicht wirklich. Uns war es wichtig nicht zu seriös
 
 Aus der Grafik kann man unsere ersten Ideen und Mockups entnehmen, was wir für die Zwischenpräsentation erstellt hatten.
 
+# Der Spieler
+![image](https://github.com/akin75/SWTP/assets/73490567/c8010a4f-fa60-474d-aa3e-d5ba1a330426)
+
+
