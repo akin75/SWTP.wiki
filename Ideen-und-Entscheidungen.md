@@ -1,4 +1,5 @@
 # Das Spiel
+<img width="375" alt="Bildschirmfoto 2023-09-09 um 14 40 32" src="https://github.com/akin75/SWTP/assets/73490567/64820c3a-f1e0-44ff-954b-be8590639c9f">
 ![image](https://github.com/akin75/SWTP/assets/73490567/32c0d417-0f97-4996-b74e-3e9f791dde7c)
 
 Wir haben uns dafür entschieden einen 2D-TopDown-Shooter zu programmieren. Inspiriert lassen haben wir uns von "Dead Ops", was ebenfalls ein TopDown-Shooter ist aber in 3D. Es ist ein Zombie Survival Spiel von der Call of Duty Reihe, diese aber ist aus der Vogelperspektive.
