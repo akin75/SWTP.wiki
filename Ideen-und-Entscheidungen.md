@@ -19,3 +19,27 @@ Der Spieler besteht aus einem Zombie Prefab. Wir haben es umgefärbt und die Arm
 
 Wir haben als Spieler 4 verschiedene Waffen. Es gibt die Pistole, Dual Pistole, Maschinengewehr und Schrotflinte. Mit jedem Aufstieg eines Levels, schaltet man eine Waffe frei. Starten tut man mit der bloßen Pistole. Damit der Spieler nicht zu stark wird für den Anfang, haben wir ein Nachladesystem hinzugefügt. Der Spieler hat nämlich unendlich Munition. Nachladen tut man mit der Taste "R".
 
+# Zombies
+![image](https://github.com/akin75/SWTP/assets/73490567/df3c8794-756b-4237-b1a0-01a38f36e7d6)
+
+Es gibt viele verschiedene Arten von Zombies. Uns war es wichtig es nicht bei einer Zombie Variation zu lassen.
+Die Zombies geben dem Spiel eine Abwechslung und viele weitere Herausforderungen.
+Von 3 Zombie Varianten gibt es auch eine Boss Variante.
+
+## Hier die Auflistung der Zombies (von Links nach Rechts):
+* **Normaler Zombie**
+* **Exploder :**
+* **Runner :**
+* **Spitter :**
+* **Mini Zombie :**
+* **Crawler :** 
+* **Tank :**
+
+
+
+
+
+
+
+
+
