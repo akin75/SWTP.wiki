@@ -15,4 +15,7 @@ Aus der Grafik kann man unsere ersten Ideen und Mockups entnehmen, was wir für 
 # Der Spieler
 ![image](https://github.com/akin75/SWTP/assets/73490567/c8010a4f-fa60-474d-aa3e-d5ba1a330426)
 
+Der Spieler besteht aus einem Zombie Prefab. Wir haben es umgefärbt und die Arme angepasst, sodass sie bei jedem Schuss eine Rückstoß Bewegung macht. Mit den Tasten W,A,S,D kann man den Spieler bewegen. Wenn der Spieler sich bewegt hört man die Schritte.
+
+Wir haben als Spieler 4 verschiedene Waffen. Es gibt die Pistole, Dual Pistole, Maschinengewehr und Schrotflinte. Mit jedem Aufstieg eines Levels, schaltet man eine Waffe frei. Starten tut man mit der bloßen Pistole. Damit der Spieler nicht zu stark wird für den Anfang, haben wir ein Nachladesystem hinzugefügt. Der Spieler hat nämlich unendlich Munition. Nachladen tut man mit der Taste "R".
 
