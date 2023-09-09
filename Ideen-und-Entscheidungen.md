@@ -63,7 +63,7 @@ Links oben im Shop ist das Level des Spielers zu erkennen und Rechts oben die An
 Die GUI ist schon eine vorgefertigte aus einem Asset Pack (Name des Asset Packs: TDS Modern).
 
 # Perk Upgrades
-![image](https://github.com/akin75/SWTP/assets/73490567/3fe21e5e-abaa-4bbd-8ce2-12bb203ae6bd)
+![image](https://github.com/akin75/SWTP/assets/73490567/0900d982-c8e3-4bf9-9635-e4ba2755b764)
 
 Der Spieler soll nicht nur in der Lage sein, seine Waffen zu verbessern, sondern auch sich selbst.
 Es gibt die Auswahl mehr Leben, Geschwindigkeit, Kritischer Schaden und Kritische Chance zu verbessern.
@@ -101,7 +101,7 @@ Der Wavespawner ist nicht statisch an irgendwelche Stellen platziert sondern pas
 Dadurch haben wir keine festen Spawn Felder und bringen ebenfalls Vielfalt in das Spiel. Der Zombie muss dann auch keine Lange Wege bis zum Spieler laufen.
 
 # Ingame UI
-![image](https://github.com/akin75/SWTP/assets/73490567/29d34df7-7734-4e9c-a283-d5e663753526)
+![image](https://github.com/akin75/SWTP/assets/73490567/a9209f2b-7383-442f-8be1-3555f94aa6d2)
 
 Die UI stammt ebenfalls aus dem vorgefertigten Asset Pack.
 In dieser wird die aktuell ausgewählte Waffe angezeigt mit der noch vorhandenen Munition.
