@@ -23,6 +23,8 @@ Wir haben als Spieler 4 verschiedene Waffen. Es gibt die Pistole, Dual Pistole, 
 ![image](https://github.com/akin75/SWTP/assets/73490567/df3c8794-756b-4237-b1a0-01a38f36e7d6)
 
 Es gibt viele verschiedene Arten von Zombies. Uns war es wichtig es nicht bei einer Zombie Variation zu lassen.
+Die Zombies sind mit einem A* Algorithmus Paket aus dem Internet versehen. Dadurch haben nun eine künstliche Intelligenz, die die Position des Spielers sucht und den auch jagt.
+Die Zombies machen auch Geräusche und bringen einen kleinen Horrofaktor mit ins Spiel.
 Die Zombies geben dem Spiel eine Abwechslung und viele weitere Herausforderungen.
 Von 3 Zombie Varianten gibt es auch eine Boss Variante.
 
@@ -40,7 +42,70 @@ Von 3 Zombie Varianten gibt es auch eine Boss Variante.
 * **Boss Spitter**
 * **Boss Tank**
 
+# Items
+![image](https://github.com/akin75/SWTP/assets/73490567/e152275a-105a-49e1-a237-b2d5b8c1dc07)
 
+In unserem Spiel haben wir uns auch dafür entschieden, Items hinzuzufügen. Wir haben bemerkt, dass das Spiel mit dem bloßen abschießen der Zombies zu langweilig wurde. Es gibt nun zerstörbare Kisten, die entweder Münzen oder Medikits fallen lassen (Rechts auf dem Bild).
+Mit den Münzen kann man die Waffen verbessern und die Minen. Mit dem Medikit kann man sich heilen.
+
+Wir haben auch Minen hinzugefügt. Es gibt 2 verschieden Minen. Die obere auf dem Bild ist eine Bait-Mine. Wenn diese Mine platziert wird, laufen die Zombies, die im Radius dieser Mine sind, auf die Mine zu und werden abgelenkt. Die untere auf dem Bild ist eine normale Mine. Diese explodiert wenn ein Zombie auf die tretet. Es verursacht viel Schaden auf einen bestimmten Radius.
+
+Im Spiel findet man auch Fässer (In der Mitte des Bildes). Das untere rote Fass ist ein explodierender Fass. Wenn man das rote Fass paar mal abschießt explodiert es und verursacht viel Schaden in einem bestimmten Radius. Das obere Fass ist unzerstörbar. Es dient eher als ein Hindernis und bringt etwas Abwechslung in die Map.
+
+# Shop
+![image](https://github.com/akin75/SWTP/assets/73490567/07055da4-d663-43a8-b4b6-1cbce0267757)
+
+In unserem Spiel gibt es einen Shop, wo man seine Waffen verbessern kann, mit den aufgesammelten Münzen.
+Der Spieler hat die Wahl, welche Waffen er verbessern möchte.
+Dies haben wir implementiert, damit man mit der Zeit nicht zu schwach bleibt.
+Die Zombies wären nach einer gewissen Anzahl an Wellen viel zu stärk und es wäre sogar schon fast unmöglich zu überleben.
+Links oben im Shop ist das Level des Spielers zu erkennen und Rechts oben die Anzahl an Münzen.
+Die GUI ist schon eine vorgefertigte aus einem Asset Pack (Name des Asset Packs: TDS Modern).
+
+# Perk Upgrades
+![image](https://github.com/akin75/SWTP/assets/73490567/3fe21e5e-abaa-4bbd-8ce2-12bb203ae6bd)
+
+Der Spieler soll nicht nur in der Lage sein, seine Waffen zu verbessern, sondern auch sich selbst.
+Es gibt die Auswahl mehr Leben, Geschwindigkeit, Kritischer Schaden und Kritische Chance zu verbessern.
+Diese Idee kommt aus dem Spiel "Archero", wo man immer nach jedem besiegten Raum seine Perks upgraden konnte.
+Wir haben uns dafür entschieden, nach jedem aufgestiegenen Level die Perks upgraden zu können.
+Die Icons sind Spritzen, weil sie die Idee des "Dopings" widerspiegelt, womit der Spieler stärker und schneller wird.
+
+# Map
+![image](https://github.com/akin75/SWTP/assets/73490567/05ce861d-8944-43c8-90c6-2bfe3a50812b)
+
+Die Map haben wir selber per Hand erstellt. Auch wenn wir eine WFC (Wave Function Collapse) haben, welches uns die Maps generieren könnte, waren wir nicht wirklich zufrieden mit den erstellten Maps. Wir haben uns dafür entschieden, dass das WFC das Wald links auf der Map lieber generieren sollte. Es tut auch die Fässer platzieren und die zerstörbaren Kisten.
+Das Problem sind die Tiles, die es nicht ermöglicht haben einheitliche und anschauliche Maps zu generieren.
+
+In der Mitte der Map haben wir eine Brücke, die man überqueren kann und auf der sich zerstörbare Kisten und Fässer beider Arten verbirgen.
+Rechts oben in der Map ist der Shop am Auto, welches in die Wand gefahren ist. Neben dem Auto stehen auch 2 "Dummy" Soldaten als Dekoration.
+Starten tun wir als Spieler links auf der Map neben dem zerstörten Helikopter. Das soll zeigen, dass wir einen Hubschrauber Absturz überlebt haben, aber nun uns gegen Zombie Wellen verteidigen müssen.
+Rechts ist auch das einzige Gebäude, was man betreten kann, die anderen sind eher als Dekoration gedacht.
+Es befinden sich auch einige zerstörte Panzer und Autos auf der Map, was einem klarmacht, dass wir in einer Militärbasis sind.
+
+# Light
+![image](https://github.com/akin75/SWTP/assets/73490567/511cacf4-1df3-4104-a9e7-9d4190a2edaf)
+
+Um dem düsteren Stil näher zu kommen, haben wir die Map etwas dunkler gemacht und Taschenlampen hinzugefügt.
+Nach einer Anzahl von Wellen fangen an die Lichter in den Gebäuden und die Taschenlampe am Spieler zu flackern.
+Diese gibt dem Spiel eine düstere und horrende Atmosphäre.
+Das Gebäude welches man betreten kann, flackert mit rotem Licht. Es soll einen noch angsteinflößenden Eindruck hinterlassen. Beinahe schon dem Spieler Angst machen, wenn er das Gebäude betritt.
+
+# WaveSpawner
+![image](https://github.com/akin75/SWTP/assets/73490567/3b14e910-6fc6-47fc-8300-8345dcee0724)
+
+Der Wavespawner ist nur als Entwickler konfigurierbar. Das gibt uns die Möglichkeit mehr zu testen und balancing zu machen.
+Hier haben wir die Möglichkeit anzupassen, welche Zombies wir in welcher Welle haben möchten und die Anzahl in der jeweiligen Welle.
+Es ist sehr vielfältig und lässt den Entwickler viel variieren.
+Der Wavespawner ist nicht statisch an irgendwelche Stellen platziert sondern passt sich selbst an die Position des Spielers an.
+Dadurch haben wir keine festen Spawn Felder und bringen ebenfalls Vielfalt in das Spiel. Der Zombie muss dann auch keine Lange Wege bis zum Spieler laufen.
+
+# Ingame UI
+![image](https://github.com/akin75/SWTP/assets/73490567/29d34df7-7734-4e9c-a283-d5e663753526)
+
+Die UI stammt ebenfalls aus dem vorgefertigten Asset Pack.
+In dieser wird die aktuell ausgewählte Waffe angezeigt mit der noch vorhandenen Munition.
+Die grüne Leiste sind die Lebenspunkte und darunter ist Level Leiste. Die Level Leiste erhöht sich mit der Tötung der Zombies. Wird die Leiste voll, dann steigt der Spieler ein Level auf. Die Anzahl der gesammelten Münzen und erledigten Zombies befinden sich oben am Rand des Fensters.
 
 
 
