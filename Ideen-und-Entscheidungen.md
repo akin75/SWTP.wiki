@@ -107,9 +107,10 @@ Die UI stammt ebenfalls aus dem vorgefertigten Asset Pack.
 In dieser wird die aktuell ausgewählte Waffe angezeigt mit der noch vorhandenen Munition.
 Die grüne Leiste sind die Lebenspunkte und darunter ist Level Leiste. Die Level Leiste erhöht sich mit der Tötung der Zombies. Wird die Leiste voll, dann steigt der Spieler ein Level auf. Die Anzahl der gesammelten Münzen und erledigten Zombies befinden sich oben am Rand des Fensters.
 
+# Achievements
+![image](https://github.com/akin75/SWTP/assets/73490567/96e7b3bd-0bf3-4c4a-af0d-0d59933fdd2f)
 
-
-
+Hier sieht man die ersten Konzepte und Ideen der Achievements. Diese haben wir hinzugefügt um etwas Abwechslung und Herausforderungen in das Spiel zu bringen. Der Spieler muss eine gewisse Anzahl an Zombies erledigen mit bestimmten Waffen um Belohnungen zu erhalten. 
 
 
 
