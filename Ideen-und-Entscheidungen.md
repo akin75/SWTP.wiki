@@ -1,5 +1,10 @@
-# Das Spiel
+# Spiel Name
 <img width="375" alt="Bildschirmfoto 2023-09-09 um 14 40 32" src="https://github.com/akin75/SWTP/assets/73490567/64820c3a-f1e0-44ff-954b-be8590639c9f">
+
+Dieser Name ist inspiriert aus einem Audio Pack den wir benutzen in unserem Spiel.
+Es klingt auch gruselig und erfüllt den Zweck einem düsteren Spiel näher zu kommen.
+
+# Das Spiel
 
 ![image](https://github.com/akin75/SWTP/assets/73490567/32c0d417-0f97-4996-b74e-3e9f791dde7c)
 
