@@ -129,6 +129,12 @@ Hier sieht man die ersten Konzepte und Ideen der Achievements. Diese haben wir h
 ## Minigun
 Die Minigun konnte leider nicht implementiert werden, weil sie sehr verbuggt war und uns nicht mehr viel Zeit übrig blieb diese zu ändern.
 
+## Pause Screen
+Der Pause Bildschirm pausiert nicht alles. Es ist möglich, im Pause Bildschirm nachzuladen, und so den delay umzugehen.
+
+## Ammo Anzeige
+Durch manche Perks, die man durch die Achievements erhält, funktioniert die Anzeige der Ammo nicht mehr richtig. Der Wert in der GUI geht teilweise ins negative.
+
 ## CI Pipeline
 Die CI Pipeline hat uns am Anfang sehr viel Kopfschmerzen bereitet. Sie lief selten erfolgreich. Es lag jedoch an einem Asset Pack was wir am Anfang hinzugefügt hatten und sehr viele Dateien beinhaltete. Durch die Löschung des Asset Packs lief die CI dann erfolgreich und das Caching funktionierte auch. Aus einer Laufzeit von 25 bis 30 Minuten ergab sich mit dem Caching eine Laufzeit von nur 6 Minuten. Was einem sehr viel Zeit spart.
 
