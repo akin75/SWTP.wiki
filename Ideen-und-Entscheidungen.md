@@ -81,7 +81,7 @@ Wir haben uns dafür entschieden, nach jedem aufgestiegenen Level die Perks upgr
 Die Icons sind Spritzen, weil sie die Idee des "Dopings" widerspiegelt, womit der Spieler stärker und schneller wird.
 
 # Map
-![image](https://github.com/akin75/SWTP/assets/73490567/05ce861d-8944-43c8-90c6-2bfe3a50812b)
+![image](https://github.com/akin75/SWTP/assets/73490567/d68fdece-d5cf-4c65-a179-89b1bf83db10)
 
 Die Map haben wir selber per Hand erstellt. Auch wenn wir eine WFC (Wave Function Collapse) haben, welches uns die Maps generieren könnte, waren wir nicht wirklich zufrieden mit den erstellten Maps. Wir haben uns dafür entschieden, dass das WFC das Wald links auf der Map lieber generieren sollte. Es tut auch die Fässer platzieren und die zerstörbaren Kisten.
 Das Problem sind die Tiles, die es nicht ermöglicht haben einheitliche und anschauliche Maps zu generieren.
