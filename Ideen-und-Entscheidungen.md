@@ -53,7 +53,11 @@ Wir haben auch Minen hinzugefügt. Es gibt 2 verschieden Minen. Die obere auf de
 Im Spiel findet man auch Fässer (In der Mitte des Bildes). Das untere rote Fass ist ein explodierender Fass. Wenn man das rote Fass paar mal abschießt explodiert es und verursacht viel Schaden in einem bestimmten Radius. Das obere Fass ist unzerstörbar. Es dient eher als ein Hindernis und bringt etwas Abwechslung in die Map.
 
 # Shop
-![image](https://github.com/akin75/SWTP/assets/73490567/07055da4-d663-43a8-b4b6-1cbce0267757)
+![image](https://github.com/akin75/SWTP/assets/73490567/a050e541-5b4f-43e4-8d40-8b6995c89f91)
+![image](https://github.com/akin75/SWTP/assets/73490567/8ab13e3f-f893-40e1-bea8-8dfc91f3dfa4)
+![image](https://github.com/akin75/SWTP/assets/73490567/5c2f8706-085b-41ad-8b6c-045e2c53981e)
+![image](https://github.com/akin75/SWTP/assets/73490567/fe64a30f-3768-4893-ae97-06ea03205128)
+
 
 In unserem Spiel gibt es einen Shop, wo man seine Waffen verbessern kann, mit den aufgesammelten Münzen.
 Der Spieler hat die Wahl, welche Waffen er verbessern möchte.
@@ -79,6 +83,8 @@ Das Problem sind die Tiles, die es nicht ermöglicht haben einheitliche und ansc
 
 In der Mitte der Map haben wir eine Brücke, die man überqueren kann und auf der sich zerstörbare Kisten und Fässer beider Arten verbirgen.
 Rechts oben in der Map ist der Shop am Auto, welches in die Wand gefahren ist. Neben dem Auto stehen auch 2 "Dummy" Soldaten als Dekoration.
+Am Start ist ebenfalls ein Shop, aber für die Minen.
+
 Starten tun wir als Spieler links auf der Map neben dem zerstörten Helikopter. Das soll zeigen, dass wir einen Hubschrauber Absturz überlebt haben, aber nun uns gegen Zombie Wellen verteidigen müssen.
 Rechts ist auch das einzige Gebäude, was man betreten kann, die anderen sind eher als Dekoration gedacht.
 Es befinden sich auch einige zerstörte Panzer und Autos auf der Map, was einem klarmacht, dass wir in einer Militärbasis sind.
@@ -111,6 +117,15 @@ Die grüne Leiste sind die Lebenspunkte und darunter ist Level Leiste. Die Level
 ![image](https://github.com/akin75/SWTP/assets/73490567/96e7b3bd-0bf3-4c4a-af0d-0d59933fdd2f)
 
 Hier sieht man die ersten Konzepte und Ideen der Achievements. Diese haben wir hinzugefügt um etwas Abwechslung und Herausforderungen in das Spiel zu bringen. Der Spieler muss eine gewisse Anzahl an Zombies erledigen mit bestimmten Waffen um Belohnungen zu erhalten. 
+
+
+# Probleme
+
+## Minigun
+Die Minigun konnte leider nicht implementiert werden, weil sie sehr verbuggt war und uns nicht mehr viel Zeit übrig blieb diese zu ändern.
+
+## CI Pipeline
+Die CI Pipeline hat uns am Anfang sehr viel Kopfschmerzen bereitet. Sie lief selten erfolgreich. Es lag jedoch an einem Asset Pack was wir am Anfang hinzugefügt hatten und sehr viele Dateien beinhaltete. Durch die Löschung des Asset Packs lief die CI dann erfolgreich und das Caching funktionierte auch. Aus einer Laufzeit von 25 bis 30 Minuten ergab sich mit dem Caching eine Laufzeit von nur 6 Minuten. Was einem sehr viel Zeit spart.
 
 
 
