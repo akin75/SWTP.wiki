@@ -132,5 +132,10 @@ Die Minigun konnte leider nicht implementiert werden, weil sie sehr verbuggt war
 ## CI Pipeline
 Die CI Pipeline hat uns am Anfang sehr viel Kopfschmerzen bereitet. Sie lief selten erfolgreich. Es lag jedoch an einem Asset Pack was wir am Anfang hinzugefügt hatten und sehr viele Dateien beinhaltete. Durch die Löschung des Asset Packs lief die CI dann erfolgreich und das Caching funktionierte auch. Aus einer Laufzeit von 25 bis 30 Minuten ergab sich mit dem Caching eine Laufzeit von nur 6 Minuten. Was einem sehr viel Zeit spart.
 
+## Spielmodis
+![image](https://github.com/akin75/SWTP/assets/73490567/2203d325-21a0-4fd9-9fbd-1a46d78fb44b)
+
+Hier haben wir unsere Ideen aufgelistet, wie wir eigentlich das Spiel haben wollten aber aus zeitlichen Gründen nicht mehr umsetzen konnten.
+Jetzt ist das Spiel ein Wellen Survival Spiel gegen unendlich viele Wellen. Wir haben uns eher auf die Spiel Mechanik konzentriert, mit den ganzen Waffen, Zombies, Shop, UI und Items, deshalb blieb uns am Ende nicht mehr viel Zeit. 
 
 
