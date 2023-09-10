@@ -64,7 +64,7 @@ Wir haben nun einen Killcounter als Gamescore und eine CI/CD die unser Spiel als
 
 # 5. Sprint
 
-# Tickets
+## Tickets
 * Als Spieler möchte ich verschiedene Gegner in einer Welle haben für mehr Spielspaß.
 * Als Spieler haben wir ein Nachladesystem, damit wir nicht OP sind.
 * Als Spieler möchte ich zerstörbare Kisten mit Items drinnen haben, für mehr Spielabwechslung.
@@ -79,7 +79,7 @@ Wir haben unseren Wavespawner so angepasst, dass wir selber die Wellen bestimmen
 
 # 6. Sprint
 
-# Tickets
+## Tickets
 * Als Entwickler wollen wir Sounds sammeln, für ein Feedbacksystem.
 * Als Spieler möchte ich die Information zum Wellensystem im UI angezeigt haben für mehr Überblick im Spiel.
 * Als Spieler möchte ich einen Main Menü haben, um die Einstellungen zu verändern.
@@ -93,7 +93,7 @@ Das Nachladesystem musste nochmal überarbeitet werden, weil es Probleme mit der
 
 # 7. Sprint
 
-# Tickets
+## Tickets
 * Als Spieler möchte ich einen besseren Looping haben für das Spielspaß.
 * Als Spieler möchte ich einen Wellensystem haben für den Spielspaß.
 * Als Spieler will ich verschiedene Icons im Perk Upgrade haben.
@@ -108,7 +108,7 @@ Für das bessere Looping und Wellensystem haben wir die Wellen so angepasst, das
 
 # 8. Sprint
 
-# Tickets
+## Tickets
 * Als Spieler möchte ich Missionen haben.
 * Als Spieler möchte ich beim Schießen der Shotgun eine bessere Streuung haben.
 * Als Entwickler will die Idee von WFC weiter verfolgen.
@@ -121,7 +121,7 @@ Das WFC konnten wir leider nicht so einsetzen, wie wir es uns gewünschten hatte
 
 # 9. Sprint
 
-# Tickets
+## Tickets
 * Als Spieler möchte ich die Upgrades mit neuen Icons gestalten.
 * Als Spieler möchte ich die Möglichkeit haben, GUI und Damage Popups an- oder abzuschalten, für mehr Atmosphäre.
 * Als Spieler möchte ich ein Icon vom Spiel anklicken können, um das Spiel zu starten.
